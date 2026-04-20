@@ -1,0 +1,12 @@
+h1{
+text-align: center;
+color: black;
+font-family: fantasy; 
+}
+
+img{
+     display: flex;
+    justify-content: center;
+    margin: auto ;
+    height: 500px;
+}
